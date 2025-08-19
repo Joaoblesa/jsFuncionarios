@@ -1,88 +1,43 @@
-* {
-    margin: 0;
+*{
     padding: 0;
+    margin: 0;
     box-sizing: border-box;
 }
-
-body {
+body{
     height: 100vh;
     width: 100%;
     display: flex;
     justify-content: center;
+    background-color: rgb(240, 240, 2340);
 }
-
-/* .quadrados {
-    display: flex;
-    gap: 10px;
-    justify-content: center;
-    align-items: center;
-    border-radius: 10px;
-}
-
-.quadrado1 {
-    width: 150px;
-    height: 150px;
-    background-color: white;
-    box-shadow: 0px  1px 2px rgba(0, 0, 0, 0.3);
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    border-radius: 10px;
-}
-
-.quadrado2 {
-    width: 150px;
-    height: 150px;
-    background-color: white;
-    box-shadow: 0px  1px 2px rgba(0, 0, 0, 0.3);
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    border-radius: 10px;
-}
-
-.quadrado3 {
-    width: 150px;
-    height: 150px;
-    background-color: white;
-    box-shadow: 0px  1px 2px rgba(0, 0, 0, 0.3);
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    border-radius: 10px;
-}
-
-.quadrado4 {
-    width: 150px;
-    height: 150px;
-    background-color: white;
-    box-shadow: 0px  1px 2px rgba(0, 0, 0, 0.3);
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    border-radius: 10px;
-}
-
-.quadrado1 img {
+.container{
+    height: 1000px;
     width: 70%;
-    height: 70%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    row-gap: 100px;
+}
+.box{
+    width: 210px;
+    height: 180px;
+    box-shadow: 0px 1px 3px rgba(0,0,0,0.4);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    row-gap: 5px;
+}
+.box img{
+    width: 90px;
+    height: 100px;
     border-radius: 50%;
 }
-
-.quadrado2 img {
-    width: 70%;
-    height: 70%;
-    border-radius: 50%;
+.cargo{
+    font-size: 1rem;
 }
-
-.quadrado3 img {
-    width: 70%;
-    height:70%;
-    border-radius: 50%;
+.nome{
+    font-size: 1.5rem;
 }
-
-.quadrado4 img {
-    width: 70%;
-    height: 70%;
-    border-radius: 50%;
-} */

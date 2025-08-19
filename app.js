@@ -1,23 +1,32 @@
 'use strict'
 
-import funcionarios  from './produtos.json' with {type: 'json'}
+import funcionario from './funcionarios/funcionarios.json' with { type: 'json' }
 
-function adicionarFuncionario (funcionarios){
-    const funcionario = document.getElementById('funcionario')
+function criarGaleria(funcionario) {
+    const galeria = document.getElementById('container')
+
     const img = document.createElement('img')
-    img.src = Img.url
+    img.src = funcionario.imagem
 
     const container = document.createElement('div')
-    container.className = 'titulo'
+    container.className = 'box'
 
-    const nome = document.createElement('h1')
-    emprego.className = 'nome'
+    const titulo = document.createElement('h1')
+    titulo.className = 'nome'
+    titulo.textContent = funcionario.nome
 
-    funcionario.appendChild(img)
-    container.appendChild(nome)
-    nome.appendChild(h1)
+    const cargo = document.createElement('p')
+    cargo.className = 'cargo'
+    cargo.textContent = funcionario.cargo
 
+    container.appendChild(img)
+    container.appendChild(titulo)
+    container.appendChild(cargo)
+    galeria.appendChild(container)
 }
 
+function carregarImagens() {
+    funcionario.forEach(criarGaleria)
+}
 
-
+carregarImagens()
